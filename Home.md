@@ -18,13 +18,13 @@ This section addresses information regarding the currently supported operating s
 
 ### Supported Architectures
 * v0.1-alpha-76 was fully tested and is supported on the following architectures:
-** x86/x64
-** ARM
+ - x86/x64
+ - ARM
 
 ### Supported Operating Systems
 * v0.1-alpha-76 was fully tested is supported on the following operating systems:
-** GNU/Linux based
-** FreeBSD
+ - GNU/Linux based
+ - FreeBSD
 
 ## Bugs
 Send bug reports to bugs@usched.org
