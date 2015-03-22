@@ -7,11 +7,11 @@ The following subsections describe the project planning for the next stable rele
 ### Current Stable Release
 * (no stable releases are available yet)
 
-### Current Unstable Stage
-* v0.1-alpha-xx
-
 ### Next Stable Release
 * v0.1 (stable) on 30th April 2015 (expected)
+
+### Current Unstable Stage
+* v0.1-alpha-xx
 
 ## Support
 This section addresses information regarding the currently supported operating systems and architectures.
