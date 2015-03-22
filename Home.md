@@ -1,14 +1,30 @@
 ## Contributions
 To contribute to the project, fork it on GitHub and send a pull request with a detailed description of the changes, purpose and improvements made.
 
-## Planning
+## Releases
 The following subsections describe the project planning for the next stable releases
+
+### Current Stable Release
+* (no stable releases are available yet)
+
+### Current Unstable Stage
+* v0.1-alpha-xx
 
 ### Next Stable Release
 * v0.1 (stable) on 30th April 2015 (expected)
 
+## Support
+This section addresses information regarding the currently supported operating systems and architectures.
+
+### Supported Architectures
+* v0.1-alpha-76 was fully tested and is supported on the following architectures:
+** x86/x64
+** ARM
+
 ### Supported Operating Systems
- * v0.1-alpha-76 was tested and is fully supported under GNU/Linux and FreeBSD operating systems
+* v0.1-alpha-76 was fully tested is supported on the following operating systems:
+** GNU/Linux based
+** FreeBSD
 
 ## Bugs
 Send bug reports to bugs@usched.org
