@@ -11,18 +11,18 @@ The following subsections describe the project planning for the next stable rele
 * v0.1 (stable) on 30th April 2015 (expected)
 
 ### Current Unstable Stage
-* v0.1-alpha-xx
+* v0.1-beta-xx
 
 ## Support
 This section addresses information regarding the currently supported operating systems and architectures.
 
 ### Supported Architectures
-* v0.1-alpha-76 was fully tested and is supported on the following architectures:
+* v0.1-beta-01 was fully tested and is supported on the following architectures:
  - x86/x64
  - ARM
 
 ### Supported Operating Systems
-* v0.1-alpha-76 was fully tested is supported on the following operating systems:
+* v0.1-beta-01 was fully tested is supported on the following operating systems:
  - GNU/Linux based
  - FreeBSD
 
