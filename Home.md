@@ -22,7 +22,7 @@ This section addresses information regarding the currently supported operating s
  - ARM
 
 ### Supported Operating Systems
-* v0.1-beta-01 was fully tested is supported on the following operating systems:
+* v0.1-beta-01 was fully tested and is supported on the following operating systems:
  - GNU/Linux based
  - FreeBSD
 
