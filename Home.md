@@ -29,3 +29,8 @@ This section addresses information regarding the currently supported operating s
 ## Bugs
 Send bug reports to bugs@usched.org
 
+## Reaching author
+Email: pah@ucodev.org
+Twitter: @phortas
+
+
