@@ -1,6 +1,7 @@
 ## Contributions
 To contribute to the project, fork it on GitHub and send a pull request with a detailed description of the changes, purpose and improvements made.
 
+
 ## Releases
 The following subsections describe the project planning for the next stable releases
 
@@ -13,21 +14,36 @@ The following subsections describe the project planning for the next stable rele
 ### Current Unstable Stage
 * v0.1-beta-xx
 
+### Current Development Tree
+* v0.2-dev-xx
+
+
 ## Support
 This section addresses information regarding the currently supported operating systems and architectures.
 
 ### Supported Architectures
+* v0.2-dev-xx:
+ - x86/x64
+ - ARM
+
 * v0.1-beta-01 was fully tested and is supported on the following architectures:
  - x86/x64
  - ARM
 
 ### Supported Operating Systems
+* v0.2-dev-xx:
+ - GNU/Linux based
+ - FreeBSD
+ - SunOS
+
 * v0.1-beta-01 was fully tested and is supported on the following operating systems:
  - GNU/Linux based
  - FreeBSD
 
+
 ## Bugs
 Send bug reports to bugs@usched.org
+
 
 ## Reaching author
 * Email: pah@ucodev.org
