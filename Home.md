@@ -34,6 +34,7 @@ This section addresses information regarding the currently supported operating s
 * v0.2-dev-xx:
  - GNU/Linux based
  - FreeBSD
+ - OpenBSD
  - SunOS
 
 * v0.1-beta-01 was fully tested and is supported on the following operating systems:
