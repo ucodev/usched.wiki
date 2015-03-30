@@ -25,6 +25,7 @@ This section addresses information regarding the currently supported operating s
 * v0.2-dev-xx:
  - x86/x64
  - ARM
+ - SPARC
 
 * v0.1-beta-01 was fully tested and is supported on the following architectures:
  - x86/x64
