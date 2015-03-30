@@ -21,7 +21,7 @@ The following subsections describe the project planning for the next stable rele
 ## Support
 This section addresses information regarding the currently supported operating systems and architectures.
 
-### Supported Architectures
+### Supported Architectures (tested)
 * v0.2-dev-xx:
  - x86/x64
  - ARM
