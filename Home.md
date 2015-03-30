@@ -37,10 +37,12 @@ This section addresses information regarding the currently supported operating s
  - OpenBSD (>= 5.6)
  - SunOS (>= 5.10)
  - Minix (>= 3)
+ - Microsoft Windows (>= 7) [client only]
 
 * v0.1-beta-01 was fully tested and is supported on the following operating systems:
  - Linux (kernel >= 3.x.x)
  - FreeBSD 10.1
+ - Microsoft Windows (>= 7) [client only]
 
 
 ## Bugs
