@@ -30,16 +30,17 @@ This section addresses information regarding the currently supported operating s
  - x86/x64
  - ARM
 
-### Supported Operating Systems
+### Supported Operating Systems (tested)
 * v0.2-dev-xx:
- - GNU/Linux based
- - FreeBSD
- - OpenBSD
- - SunOS
+ - Linux (kernel >= 3.x.x)
+ - FreeBSD (>= 10.1)
+ - OpenBSD (>= 5.6)
+ - SunOS (>= 5.10)
+ - Minix (>= 3)
 
 * v0.1-beta-01 was fully tested and is supported on the following operating systems:
- - GNU/Linux based
- - FreeBSD
+ - Linux (kernel >= 3.x.x)
+ - FreeBSD 10.1
 
 
 ## Bugs
