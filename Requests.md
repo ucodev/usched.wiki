@@ -11,5 +11,5 @@ To request new features, you should first edit this page and write give a detail
 * **Target**
  - To which tree should it be added? (eg: v0.3)
 * **Comments**:
- - One comment per bullet, per user (by **ucodev**, 31th March 2015, 8:45pm)
- - Another comment to the feature (by **userxpto**, 31th March 2015, 9:25pm)
+ - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
+ - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
