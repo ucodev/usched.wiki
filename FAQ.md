@@ -15,7 +15,7 @@
 * A free and open source command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages.
 
 ### What does uSched mean?
-* It means uCodev Scheduler.
+* It means [uCodev](https://github.com/ucodev) Scheduler.
 
 ### How can I install it?
 * See the [INSTALL.txt](https://github.com/ucodev/usched/blob/v0.1/doc/text/INSTALL.txt) file.
