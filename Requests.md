@@ -10,6 +10,8 @@ To request new features, you should first edit this page and write give a detail
  - Where will it be applicable? Describe at least one use case.
 * **Target**
  - To which tree should it be added? (eg: v0.3)
+* **Contact or URL**
+ - A contact or URL that can identify you (e.g: [ucodev](https://github.com/ucodev))
 * **Comments**:
  - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
  - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
