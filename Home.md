@@ -48,6 +48,8 @@ This section addresses information regarding the currently supported operating s
 
 # Getting Help
 
+If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, ask your question on one of the following websites, depending on the question:
+
 * For questions regarding command-line usage or programming interface:
  - Ask your question on [Stack Overflow](http://stackoverflow.com/) with the tag **usched**
 
