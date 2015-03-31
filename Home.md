@@ -60,7 +60,7 @@ This section addresses information regarding the currently supported operating s
 If you think you've find a bug, you can report it by:
 
 * Opening an Issue on GitHub
-* Send an email to bugs@usched.org
+* Sending an email to bugs@usched.org
 
 
 # Reaching author
