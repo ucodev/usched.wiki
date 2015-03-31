@@ -4,7 +4,7 @@
 * [What does uSched mean?](https://github.com/ucodev/usched/wiki/FAQ#what-does-usched-mean)
 * [How can I install it?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-install-it)
 * [Where does it run?](https://github.com/ucodev/usched/wiki/FAQ#where-does-it-run)
-* [In what languages is it developed?]()
+* [In what languages is it developed?](https://github.com/ucodev/usched/wiki/FAQ#in-what-languages-is-it-developed)
 * [What can I do with uSched that I can't with Crontab?](https://github.com/ucodev/usched/wiki/FAQ#what-can-i-do-with-usched-that-i-cant-with-crontab)
 * [Can I (or should I) replace the Crontab with uSched?](https://github.com/ucodev/usched/wiki/FAQ#can-i-or-should-i-replace-the-crontab-with-usched)
 * [Why should I need it?](https://github.com/ucodev/usched/wiki/FAQ#why-should-i-need-it)
