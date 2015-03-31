@@ -59,7 +59,7 @@ This section addresses information regarding the currently supported operating s
 
 If you think you've find a bug, you can report it by:
 
-* Opening an Issue on GitHub
+* Opening an [Issue on GitHub](https://github.com/ucodev/usched/issues)
 * Sending an email to bugs@usched.org
 
 
