@@ -4,7 +4,7 @@ To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usch
 If you want to request a new feature, [follow the request form instructions](https://github.com/ucodev/usched/wiki/Requests).
 
 # Releases
-The following subsections describe the project planning for the next stable releases
+The following subsections describe the project planning for the next stable releases. For a more detailed description of future releases, see the [Roadmap](https://github.com/ucodev/usched/wiki/Roadmap).
 
 ## Current Stable Release
 * (no stable releases are available yet)
