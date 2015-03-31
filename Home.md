@@ -60,7 +60,7 @@ If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, 
 
 # Bugs
 
-If you think you've find a bug, you can report it by:
+If you think you've found a bug, you can report it by:
 
 * Opening an [Issue on GitHub](https://github.com/ucodev/usched/issues)
 * Sending an email to bugs@usched.org
