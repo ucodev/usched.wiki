@@ -34,7 +34,7 @@ Mainly in C.
 * No. Don't do that. They are different things with different purposes.
 
 ### Why should I need it?
-* Ever needed to run commands in periodic intervals for auditing, monitoring, synchronizing, and so on? Imagine that you can do it without editing the crontab nor scripting a loop. Now imagine that you can also easily set when do you want to stop the procedure and that you can do it all on local or remote machines. You can also create your own deployment script to setup hundreds of servers in no time.
+* Ever needed to run commands in periodic intervals for auditing, monitoring, synchronizing, and so on? Imagine that you can do it without editing the crontab nor scripting a loop. Now imagine that you can also easily set when do you want to stop the procedure and that you can do it all on local or remote machines. You can also create your own deployment script to setup uSched entries in hundreds of servers in no time.
 
 ### Where can I find the documentation?
 * You can access the uSched documentation in [HTML](http://doc.usched.org/uSched_Reference_Manual.html) and [PDF](http://doc.usched.org/uSched_Reference_Manual.pdf) formats.
