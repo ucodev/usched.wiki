@@ -27,7 +27,7 @@
 Mainly in C.
 
 ### What can I do with uSched that I can't with Crontab?
-* Easily integrate it in your applications through the client library, allowing you to manage scheduled comamnds on local and remote machines. It currently supports C, Python, Java, PHP and C#.
+* Easily integrate it in your applications through the client library, allowing you to manage scheduled commands on local and remote machines. It currently supports C, Python, Java, PHP and C#.
 * Also it will allow you to setup intervals lesser than 1 minute (currently 1 seconds is the minimum supported interval on uSched, but it'll be lowered in future versions up to miliseconds).
 
 ### Can I (or should I) replace the Crontab with uSched?
