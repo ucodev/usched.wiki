@@ -1,14 +1,14 @@
 # FAQ
 
 * [What is uSched?](https://github.com/ucodev/usched/wiki/FAQ#what-is-usched)
-* [What does uSched mean?]()
-* [How can I install it?]()
-* [Where does it run?]()
-* [What can I do with uSched that I can't with Crontab?]()
-* [Can I (or should I) replace the Crontab with uSched?]()
-* [Why should I need it?]()
-* [Where can I find the documentation?]()
-* [How can I make my WebApp run a routine periodically?]()
+* [What does uSched mean?](https://github.com/ucodev/usched/wiki/FAQ#what-does-usched-mean)
+* [How can I install it?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-install-it)
+* [Where does it run?](https://github.com/ucodev/usched/wiki/FAQ#where-does-it-run)
+* [What can I do with uSched that I can't with Crontab?](https://github.com/ucodev/usched/wiki/FAQ#what-can-i-do-with-usched-that-i-cant-with-crontab)
+* [Can I (or should I) replace the Crontab with uSched?](https://github.com/ucodev/usched/wiki/FAQ#can-i-or-should-i-replace-the-crontab-with-usched)
+* [Why should I need it?](https://github.com/ucodev/usched/wiki/FAQ#why-should-i-need-it)
+* [Where can I find the documentation?](https://github.com/ucodev/usched/wiki/FAQ#where-can-i-find-the-documentation)
+* [How can I make my WebApp run a routine periodically?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-make-my-webapp-run-a-routine-periodically)
 
 ### What is uSched?
 * A free and open source command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages.
