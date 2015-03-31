@@ -1,27 +1,27 @@
-## Contributions
+# Contributions
 To contribute to the project, fork it on GitHub and send a pull request with a detailed description of the changes, purpose and improvements made.
 
 
-## Releases
+# Releases
 The following subsections describe the project planning for the next stable releases
 
-### Current Stable Release
+## Current Stable Release
 * (no stable releases are available yet)
 
-### Next Stable Release
+## Next Stable Release
 * v0.1 (stable) on 30th April 2015 (expected)
 
-### Current Unstable Stage
+## Current Unstable Stage
 * v0.1-beta-xx
 
-### Current Development Tree
+## Current Development Tree
 * v0.2-dev-xx
 
 
-## Support
+# Support
 This section addresses information regarding the currently supported operating systems and architectures.
 
-### Supported Architectures (tested)
+## Supported Architectures (tested)
 * v0.2-dev-xx:
  - x86/x64
  - ARM
@@ -31,7 +31,7 @@ This section addresses information regarding the currently supported operating s
  - x86/x64
  - ARM
 
-### Supported Operating Systems (tested)
+## Supported Operating Systems (tested)
 * v0.2-dev-xx:
  - Linux (kernel >= 3.x.x)
  - FreeBSD (>= 10.1)
@@ -46,7 +46,7 @@ This section addresses information regarding the currently supported operating s
  - Microsoft Windows (>= 7) [client only]
 
 
-## Getting Help ##
+# Getting Help
 
 * For questions regarding command-line usage or programming interface:
  - Ask your question on [Stack Overflow](http://stackoverflow.com/) with the tag **usched**
@@ -55,11 +55,11 @@ This section addresses information regarding the currently supported operating s
  - Ask your question on [Server Fault](http://serverfault.com/) with the tag **usched**
 
 
-## Bugs
+# Bugs
 Send bug reports to bugs@usched.org
 
 
-## Reaching author
+# Reaching author
 * Email: pah@ucodev.org
 * Twitter: @phortas
 
