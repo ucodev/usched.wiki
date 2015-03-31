@@ -1,0 +1,1 @@
+All technical details of the uSched can be found [here](http://doc.usched.org/uSched_Reference_Manual.html).
