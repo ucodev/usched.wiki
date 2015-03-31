@@ -1,5 +1,5 @@
 # Contributions
-To contribute to the project, fork it on GitHub and send a pull request with a detailed description of the changes, purpose and improvements made.
+To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
 
 
 # Releases
