@@ -1,26 +1,26 @@
-## What is uSched?
+### What is uSched?
 * A free and open source command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages.
 
-## What does uSched mean?
+### What does uSched mean?
 * It means uCodev Scheduler.
 
-## How can I install it?
+### How can I install it?
 * See the [INSTALL.txt](https://github.com/ucodev/usched/blob/v0.1/doc/text/INSTALL.txt) file.
 
-##Where does it run?
+### Where does it run?
 * Virtually anywhere. It was designed to run on every known Operating System, although Microsoft Windows have some limitations and only the uSched Client will be able to run. Full support for Microsoft Windows will be available as of version [v0.7](https://github.com/ucodev/usched/wiki/Roadmap#v07).
 
-## What can I do with uSched that I can't with Crontab?
+### What can I do with uSched that I can't with Crontab?
 * Easily integrate it in your applications through the client library. It currently supports C, Python, Java, PHP and C#.
 * Also it will allow you to setup intervals lesser than 1 minute (currently 1 seconds is the minimum supported interval on uSched, but it'll be lowered in future versions up to miliseconds).
 
-## Why should I need it?
+### Why should I need it?
 * Ever needed to run commands in periodic intervals for auditing, monitoring, synchronizing, and so on? Imagine that you can do it without editing the crontab nor scripting a loop. Now imagine that you can also easily set when do you want to stop the procedure and that you can do it all on local or remote machines. You can also create your own deployment script to setup hundreds of servers in no time.
 
-## Where can I find the documentation?
+### Where can I find the documentation?
 * You can access the uSched documentation in [HTML](http://doc.usched.org/uSched_Reference_Manual.html) and [PDF](http://doc.usched.org/uSched_Reference_Manual.pdf) formats.
 
-## How can I make my WebApp run a routine periodically?
+### How can I make my WebApp run a routine periodically?
 * Import or load the corresponding uSched module into your WebApp.
 * **$usc->Request(**"run 'wget http://your.web.app/your_routine.php' now then every 1 hour"**);**
 * Now the your_routine.php will be fetched right now and then every 1 hour, forever (or until you stop it).
