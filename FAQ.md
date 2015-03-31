@@ -1,3 +1,7 @@
+# FAQ
+
+* [What is uSched?]()
+
 ### What is uSched?
 * A free and open source command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages.
 
