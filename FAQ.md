@@ -1,4 +1,4 @@
-# uSched FAQ
+# uSched Frequently Asked Questions
 
 * [What is uSched?](https://github.com/ucodev/usched/wiki/FAQ#what-is-usched)
 * [What does uSched mean?](https://github.com/ucodev/usched/wiki/FAQ#what-does-usched-mean)
