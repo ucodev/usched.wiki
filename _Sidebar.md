@@ -1,0 +1,1 @@
+Looking for an overview of the uSched? Check the project [README.md](https://github.com/ucodev/usched/blob/master/README.md)
