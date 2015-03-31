@@ -46,6 +46,15 @@ This section addresses information regarding the currently supported operating s
  - Microsoft Windows (>= 7) [client only]
 
 
+## Getting Help ##
+
+* For questions regarding command-line usage or programming interface:
+ - Ask your question on [Stack Overflow](http://stackoverflow.com/) with the tag '''usched'''
+
+* For questions regarding installation and configuration:
+ - Ask your question on [Server Fault](http://serverfault.com/) with the tag '''usched'''
+
+
 ## Bugs
 Send bug reports to bugs@usched.org
 
