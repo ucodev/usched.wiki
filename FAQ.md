@@ -4,6 +4,7 @@
 * [What does uSched mean?](https://github.com/ucodev/usched/wiki/FAQ#what-does-usched-mean)
 * [How can I install it?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-install-it)
 * [Where does it run?](https://github.com/ucodev/usched/wiki/FAQ#where-does-it-run)
+* [In what languages is it developed?]()
 * [What can I do with uSched that I can't with Crontab?](https://github.com/ucodev/usched/wiki/FAQ#what-can-i-do-with-usched-that-i-cant-with-crontab)
 * [Can I (or should I) replace the Crontab with uSched?](https://github.com/ucodev/usched/wiki/FAQ#can-i-or-should-i-replace-the-crontab-with-usched)
 * [Why should I need it?](https://github.com/ucodev/usched/wiki/FAQ#why-should-i-need-it)
@@ -21,6 +22,9 @@
 
 ### Where does it run?
 * Virtually anywhere. It was designed to run on every known Operating System, although Microsoft Windows have some limitations and only the uSched Client will be able to run. Full support for Microsoft Windows will be available as of version [v0.7](https://github.com/ucodev/usched/wiki/Roadmap#v07).
+
+### In what languages is it developed?
+Mainly in C.
 
 ### What can I do with uSched that I can't with Crontab?
 * Easily integrate it in your applications through the client library. It currently supports C, Python, Java, PHP and C#.
