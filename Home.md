@@ -9,41 +9,41 @@ The following subsections describe the project planning for the next stable rele
 * (no stable releases are available yet)
 
 ## Next Stable Release
-* v0.1 (stable) on 30th April 2015 (expected)
+* [v0.1](https://github.com/ucodev/usched/tree/v0.1) (stable) on 30th April 2015 (expected)
 
 ## Current Unstable Stage
-* v0.1-beta-xx
+* [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1)
 
 ## Current Development Tree
-* v0.2-dev-xx
+* [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02)
 
 
 # Support
 This section addresses information regarding the currently supported operating systems and architectures.
 
 ## Supported Architectures (tested)
-* v0.2-dev-xx:
+* [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02):
  - x86/x64
  - ARM
  - SPARC
 
-* v0.1-beta-01 was fully tested and is supported on the following architectures:
+* [v0.1-beta-01](https://github.com/ucodev/usched/tree/v0.1) was fully tested and is supported on the following architectures:
  - x86/x64
  - ARM
 
 ## Supported Operating Systems (tested)
-* v0.2-dev-xx:
- - Linux (kernel >= 3.x.x)
- - FreeBSD (>= 10.1)
- - OpenBSD (>= 5.6)
- - SunOS (>= 5.10)
- - Minix (>= 3)
- - Microsoft Windows (>= 7) [client only]
+* [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02):
+ - [Linux](http://www.kernel.org) (kernel >= 3.x.x)
+ - [FreeBSD](http://www.freebsd.org) (>= 10.1)
+ - [OpenBSD](http://www.openbsd.org) (>= 5.6)
+ - [SunOS](http://www.oracle.com/us/products/servers-storage/solaris/solaris10/overview/index.html) (>= 5.10)
+ - [Minix](http://www.minix3.org) (>= 3)
+ - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
-* v0.1-beta-01 was fully tested and is supported on the following operating systems:
- - Linux (kernel >= 3.x.x)
- - FreeBSD 10.1
- - Microsoft Windows (>= 7) [client only]
+* [v0.1-beta-01](https://github.com/ucodev/usched/tree/v0.1) was fully tested and is supported on the following operating systems:
+ - [Linux](http://www.kernel.org) (kernel >= 3.x.x)
+ - [FreeBSD](http://www.freebsd.org) 10.1
+ - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
 
 # Getting Help
@@ -67,6 +67,6 @@ If you think you've find a bug, you can report it by:
 
 # Reaching author
 * Email: pah@ucodev.org
-* Twitter: @phortas
+* Twitter: [@phortas](https://twitter.com/phortas)
 
 
