@@ -45,3 +45,6 @@ Mainly in C.
 * **$usc->Request(**"run 'wget http://your.web.app/your_routine.php' now then every 1 hour"**);**
 * Now the your_routine.php will be fetched right now and then every 1 hour, forever (or until you stop it).
 
+### How can I contribute to the project?
+* See the [project Wiki](https://github.com/ucodev/usched/wiki).
+
