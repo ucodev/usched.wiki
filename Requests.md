@@ -15,7 +15,7 @@ To request new features, tools or anything that might make sense, you should fir
 * **Requested by**
  - A contact or URL that can identify the requester (e.g: [ucodev](https://github.com/ucodev))
 * **Status**
- - ~~[Requested]~~
+ - [Requested]
 * **Comments**:
  - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
  - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
