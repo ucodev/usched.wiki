@@ -1,1 +1,1 @@
-All technical details of the uSched can be found [here](http://doc.usched.org/uSched_Reference_Manual.html).
+All technical details of the uSched can be found [here](http://doc.usched.org/uSched_Reference_Manual.html). A [FAQ](https://github.com/ucodev/usched/wiki/FAQ) is also available.
