@@ -10,6 +10,7 @@
 * [Why should I need it?](https://github.com/ucodev/usched/wiki/FAQ#why-should-i-need-it)
 * [Where can I find the documentation?](https://github.com/ucodev/usched/wiki/FAQ#where-can-i-find-the-documentation)
 * [How can I make my WebApp run a routine periodically?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-make-my-webapp-run-a-routine-periodically)
+* [How can I contribute to the project?](https://github.com/ucodev/usched/wiki/FAQ#how-can-i-contribute-to-the-project)
 
 ### What is uSched?
 * A free and open source command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages.
@@ -46,5 +47,5 @@ Mainly in C.
 * Now the your_routine.php will be fetched right now and then every 1 hour, forever (or until you stop it).
 
 ### How can I contribute to the project?
-* See the [project Wiki](https://github.com/ucodev/usched/wiki).
+* See the [here](https://github.com/ucodev/usched/wiki).
 
