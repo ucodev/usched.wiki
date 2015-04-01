@@ -52,10 +52,10 @@ This section addresses information regarding the currently supported operating s
 If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, ask your question on one of the following websites, depending on the question:
 
 * For questions regarding command-line usage or programming interface:
- - Ask your question on [Stack Overflow](http://stackoverflow.com/) with the tag **usched**
+ - Ask your question on [Stack Overflow](http://stackoverflow.com/), preferably with the tag **usched** if available.
 
 * For questions regarding installation and configuration:
- - Ask your question on [Server Fault](http://serverfault.com/) with the tag **usched**
+ - Ask your question on [Server Fault](http://serverfault.com/), preferably with the tag **usched** if available.
 
 
 # Bugs
