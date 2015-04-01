@@ -15,3 +15,9 @@ To request new features, tools or anything that might make sense, you should fir
 * **Comments**:
  - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
  - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
+
+## .deb package and apt repository ##
+
+* **Summary**
+ - .deb packages could be officially distributed for sheer convenience, or maybe they could be produced by a custom build process also provided by the source release (by [ticklemynausea](https://github.com/ticklemynausea), 1st April 2015, 1:56am)
+ - Even better would be an apt repository. (by [ticklemynausea](https://github.com/ticklemynausea), 1st April 2015, 1:56am)
