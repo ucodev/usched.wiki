@@ -1,3 +1,4 @@
+Quick Links:
 * [Wiki Home](https://github.com/ucodev/usched/wiki)
 * [FAQ](https://github.com/ucodev/usched/wiki/FAQ)
 
