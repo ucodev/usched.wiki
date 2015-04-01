@@ -8,10 +8,12 @@ To request new features, tools or anything that might make sense, you should fir
  - Briefly describe the feature
 * **Applicability**
  - Where will it be applicable? Describe at least one use case.
-* **Target**
+* **Target Tree**
  - To which tree should it be added? (eg: v0.3)
 * **Contact or URL**
  - A contact or URL that can identify you (e.g: [ucodev](https://github.com/ucodev))
+* **Date**
+ - 31th March 2015
 * **Comments**:
  - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
  - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
@@ -19,5 +21,16 @@ To request new features, tools or anything that might make sense, you should fir
 ## .deb package and apt repository ##
 
 * **Summary**
- - .deb packages could be officially distributed for sheer convenience, or maybe they could be produced by a custom build process also provided by the source release (by [ticklemynausea](https://github.com/ticklemynausea), 1st April 2015, 1:56am)
- - Even better would be an apt repository. (by [ticklemynausea](https://github.com/ticklemynausea), 1st April 2015, 1:56am)
+ - .deb packages could be officially distributed for sheer convenience, or maybe they could be produced by a custom build process also provided by the source release
+ - Even better would be an apt repository.
+* **Applicability**
+ - Debian/Linux apt-get integration
+* **Target Tree**
+ - v0.1 or greater
+* **Created On**
+ - 1st April 2015, 1:56am by [ticklemynausea](https://github.com/ticklemynausea)
+* **Contact or URL**
+ - [ticklemynausea](https://github.com/ticklemynausea)
+* **Comments**
+ - Makes sense for the current release [v0.1-beta-1](https://github.com/ucodev/usched/releases/tag/v0.1-beta-01). (by [ucodev](https://github.com/ucodev), 1st April 2015, 2:27am)
+ - This will also require the packaging of all uCodev Libraries that uSched depends on. (by [ucodev](https://github.com/ucodev), 1st April 2015, 2:29am)
