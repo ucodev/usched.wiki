@@ -21,7 +21,7 @@ The following subsections describe the project planning for the next stable rele
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02)
 
 
-# Support
+# Portability
 This section addresses information regarding the currently supported operating systems and architectures.
 
 ## Supported Architectures (tested)
