@@ -34,7 +34,7 @@ To request new features, tools or anything that might make sense, you should fir
 * **Requested by**
  - [ticklemynausea](https://github.com/ticklemynausea)
 * **Status**
- - ~~[Requested]~~ **[Pending]**
+ - ~~[Requested]~~ ~~[Pending]~~ [[Accepted]](https://github.com/ucodev/usched/issues/6)
 * **Comments**
  - Makes sense for the current beta release [v0.1-beta-1](https://github.com/ucodev/usched/releases/tag/v0.1-beta-01). (by [ucodev](https://github.com/ucodev), 1st April 2015, 2:27am)
  - This will also require the packaging of all uCodev Libraries that uSched depends on. (by [ucodev](https://github.com/ucodev), 1st April 2015, 2:29am)
