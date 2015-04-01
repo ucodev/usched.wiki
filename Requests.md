@@ -12,8 +12,8 @@ To request new features, tools or anything that might make sense, you should fir
  - To which tree should it be added? (eg: v0.3)
 * **Created On**
  - 31th March 2015, 8:40pm
-* **Contact or URL**
- - A contact or URL that can identify you (e.g: [ucodev](https://github.com/ucodev))
+* **Requested by**
+ - A contact or URL that can identify the requester (e.g: [ucodev](https://github.com/ucodev))
 * **Comments**:
  - One comment per bullet, per user (by [ucodev](https://github.com/ucodev), 31th March 2015, 8:45pm)
  - Another comment to the feature (by [ucodev](https://github.com/ucodev), 31th March 2015, 9:25pm)
@@ -28,8 +28,8 @@ To request new features, tools or anything that might make sense, you should fir
 * **Target Tree**
  - v0.1 or greater
 * **Created On**
- - 1st April 2015, 1:56am by [ticklemynausea](https://github.com/ticklemynausea)
-* **Contact or URL**
+ - 1st April 2015, 1:56am
+* **Requested by**
  - [ticklemynausea](https://github.com/ticklemynausea)
 * **Comments**
  - Makes sense for the current release [v0.1-beta-1](https://github.com/ucodev/usched/releases/tag/v0.1-beta-01). (by [ucodev](https://github.com/ucodev), 1st April 2015, 2:27am)
