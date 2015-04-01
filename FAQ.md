@@ -33,7 +33,7 @@ Mainly in C.
 * Also it will allow you to setup intervals lesser than 1 minute (currently 1 second is the minimum supported interval on uSched, but it'll be lowered in future versions up to miliseconds).
 
 ### Can I (or should I) replace the Crontab with uSched?
-* No. Don't do that. They are different things with different purposes.
+* No. Don't do that. They are different things with different purposes. Both can live happily together.
 
 ### Why should I need it?
 * Ever needed to run commands in periodic intervals for auditing, monitoring, synchronizing, and so on? Imagine that you can do it without editing the crontab nor scripting a loop. Now imagine that you can also easily set when do you want to stop the procedure and that you can do it all on local or remote machines. You can also create your own deployment script to setup uSched entries in hundreds of servers in no time.
@@ -48,4 +48,3 @@ Mainly in C.
 
 ### How can I contribute to the project?
 * See the [here](https://github.com/ucodev/usched/wiki).
-
