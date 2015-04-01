@@ -16,7 +16,7 @@
 * More details can be found at the [uSched Homepage](http://www.usched.org)
 
 ### What does uSched mean?
-* It means [uCodev](https://github.com/ucodev) Scheduler. If you never heard of uCodev, take a look at the [uCodev Homepage](http://www.ucodev.org)
+* It means [uCodev](https://github.com/ucodev) Scheduler. If you never heard of uCodev, take a look at the [uCodev Homepage](http://www.ucodev.org).
 
 ### How can I install it?
 * See the [INSTALL.txt](https://github.com/ucodev/usched/blob/v0.1/doc/text/INSTALL.txt) file or [the fast track](https://github.com/ucodev/usched#installation).
