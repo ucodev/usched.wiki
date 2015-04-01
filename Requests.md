@@ -10,7 +10,7 @@ To request new features, tools or anything that might make sense, you should fir
  - Where will it be applicable? Describe at least one use case.
 * **Target Tree**
  - To which tree should it be added? (eg: v0.3)
-* **Created On**
+* **Created on**
  - 31th March 2015, 8:40pm
 * **Requested by**
  - A contact or URL that can identify the requester (e.g: [ucodev](https://github.com/ucodev))
@@ -29,7 +29,7 @@ To request new features, tools or anything that might make sense, you should fir
  - Debian/Linux apt-get integration
 * **Target Tree**
  - v0.1 or greater
-* **Created On**
+* **Created on**
  - 1st April 2015, 1:56am
 * **Requested by**
  - [ticklemynausea](https://github.com/ticklemynausea)
