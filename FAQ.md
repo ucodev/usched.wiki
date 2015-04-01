@@ -52,4 +52,4 @@
 * More examples regarding the usage of the uSched API can be found [here](https://github.com/ucodev/usched#library-usage-examples).
 
 ### How can I contribute to the project?
-* See the [here](https://github.com/ucodev/usched/wiki).
+* See [here](https://github.com/ucodev/usched/wiki).
