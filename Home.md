@@ -66,7 +66,7 @@ If you think you've found a bug, you can report it by:
 * Sending an email to bugs@usched.org
 
 
-# Reaching author
+# Reaching the Author
 * Email: pah@ucodev.org
 * Twitter: [@phortas](https://twitter.com/phortas)
 
