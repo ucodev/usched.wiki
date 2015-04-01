@@ -1,4 +1,4 @@
-# Features
+# Request of Features
 
 To request new features, tools or anything that might make sense, you should first edit this page and write give a detailed description of what should be implemented and why, so everyone can see and discuss it. If accepted, it'll then be migrated into an [Issue](https://github.com/ucodev/usched/issues) with the tag **feature**.
 
