@@ -49,6 +49,7 @@
 * Import or load the corresponding uSched module into your WebApp.
 * **$usc->Request(**"run 'wget http://your.web.app/your_routine.php' now then every 1 hour"**);**
 * Now the your_routine.php will be fetched right now and then every 1 hour, forever (or until you stop it).
+* More examples regarding the usage of the uSched API can be found [here](https://github.com/ucodev/usched#library-usage-examples).
 
 ### How can I contribute to the project?
 * See the [here](https://github.com/ucodev/usched/wiki).
