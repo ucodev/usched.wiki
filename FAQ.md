@@ -24,7 +24,7 @@
 * See the [INSTALL.txt](https://github.com/ucodev/usched/blob/v0.1/doc/text/INSTALL.txt) file or [check the fast track](https://github.com/ucodev/usched#installation).
 
 ### Where does it run?
-* Virtually anywhere, but [not currently tested everywhere](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested). It was designed to run on every known Operating System, although it has some limitation on Microsoft Windows and only the uSched Client will be able to run. Full support for Microsoft Windows will be available as of version [v0.7](https://github.com/ucodev/usched/wiki/Roadmap#v07).
+* Virtually anywhere, but [not currently tested everywhere](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested). It was designed to run on every known Operating System, although it has some limitations on Microsoft Windows and only the uSched Client will be able to run. Full support for Microsoft Windows will be available as of version [v0.7](https://github.com/ucodev/usched/wiki/Roadmap#v07).
 
 ### In what languages is it developed?
 * Mainly in C.
