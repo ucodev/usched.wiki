@@ -30,9 +30,10 @@ This section addresses information regarding the currently supported operating s
  - ARM
  - SPARC
 
-* [v0.1-beta-01](https://github.com/ucodev/usched/tree/v0.1) was fully tested and is supported on the following architectures:
+* [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) was fully tested and is supported on the following architectures:
  - x86/x64
  - ARM
+ - SPARC
 
 ## Supported Operating Systems (tested)
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02):
@@ -43,9 +44,11 @@ This section addresses information regarding the currently supported operating s
  - [Minix](http://www.minix3.org) (>= 3)
  - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
-* [v0.1-beta-01](https://github.com/ucodev/usched/tree/v0.1) was fully tested and is supported on the following operating systems:
+* [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) was fully tested and is supported on the following operating systems:
  - [Linux](http://www.kernel.org) (kernel >= 3.x.x)
  - [FreeBSD](http://www.freebsd.org) 10.1
+ - [OpenBSD](http://www.openbsd.org) (>= 5.6)
+ - [SunOS](http://www.oracle.com/us/products/servers-storage/solaris/solaris10/overview/index.html) (>= 5.10)
  - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
 
