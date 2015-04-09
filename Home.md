@@ -30,12 +30,14 @@ This section addresses information regarding the currently supported operating s
  - ARM
  - SPARC
  - MIPS
+ - Alpha
 
 * [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) is supported (fully tested) on the following architectures:
  - x86/x64
  - ARM
  - SPARC
  - MIPS
+ - Alpha
 
 ## Supported Operating Systems (tested)
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02):
