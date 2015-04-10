@@ -59,6 +59,9 @@ This section addresses information regarding the currently supported operating s
  - [SunOS](http://www.oracle.com/us/products/servers-storage/solaris/solaris10/overview/index.html) (>= 5.10)
  - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
+# Getting Started
+
+Follow the [Getting Started](https://github.com/ucodev/usched/wiki/Getting-Started) guide.
 
 # Getting Help
 
