@@ -33,6 +33,7 @@ This section addresses information regarding the currently supported operating s
  - Alpha
  - SH-4
  - PPC
+ - ESA/390
 
 * [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) is supported (fully tested) on the following architectures:
  - x86/x64
