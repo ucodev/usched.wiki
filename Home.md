@@ -1,7 +1,9 @@
 [uSched](http://www.ucodev.org) is a free and [open source](https://www.gnu.org/licenses/gpl-3.0.html) command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages. See the [FAQ](https://github.com/ucodev/usched/wiki/FAQ) and the [Getting Started](https://github.com/ucodev/usched/wiki/Getting-Started) guide.
 
 # Contributions
-To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made. Before submitting the pull request, have a look into the [Unit Testing](https://github.com/ucodev/usched/wiki/Unit-Testing) wiki page. It contains some basic tests that should be performed before including new/changing existing code.
+To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
+
+Before submitting the pull request, have a look into the [Unit Testing](https://github.com/ucodev/usched/wiki/Unit-Testing) wiki page. It contains some basic tests that should be performed before including new/changing existing code.
 
 If you want to request a new feature, [follow the request form instructions](https://github.com/ucodev/usched/wiki/Requests).
 
