@@ -16,6 +16,7 @@
 # v0.4:
 
 * Full recursivity support
+* Support for loadable modules, allowing integration with any external program.
 * **Crontab** and **at** importer
 
 
