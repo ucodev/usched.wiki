@@ -90,7 +90,7 @@ The current uSched tree will probably work on other architectures that are not l
 
 # Getting Started
 
-Follow the [Getting Started](https://github.com/ucodev/usched/wiki/Getting-Started) guide.
+  ~$ usc run 'wget [https://github.com/ucodev/usched/wiki/Getting-Started](https://github.com/ucodev/usched/wiki/Getting-Started)' now
 
 # Getting Help
 
