@@ -92,6 +92,8 @@ The current uSched tree will probably work on other architectures that are not l
 
     ~$ usc run 'wget https://github.com/ucodev/usched/wiki/Getting-Started' now
 
+or click [here](https://github.com/ucodev/usched/wiki/Getting-Started).
+
 # Getting Help
 
 If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, ask your question on one of the following websites, depending on the question:
