@@ -46,6 +46,8 @@ This section addresses information regarding the currently supported operating s
  - SH-4
  - PPC
 
+The current uSched tree will probably work on other architectures that are not listed here (untested), but there's no way to know until some serious testing is performed. If you have successfully tested uSched on an architecture not listed here, please let us know.
+
 ## Supported Operating Systems (tested)
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02):
  - [Linux](http://www.kernel.org) (kernel >= 3.x.x)
