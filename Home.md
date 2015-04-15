@@ -1,3 +1,5 @@
+# Introduction
+
 [uSched](http://www.ucodev.org) is a free and [open source](https://www.gnu.org/licenses/gpl-3.0.html) command-line scheduler with an almost-natural language interpreter, delivering remote management and an intuitive programming interface for multiple programming languages. See the [FAQ](https://github.com/ucodev/usched/wiki/FAQ) and the [Getting Started](https://github.com/ucodev/usched/wiki/Getting-Started) guide.
 
 # Table of Contents
