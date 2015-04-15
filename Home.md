@@ -6,18 +6,22 @@
 
 * 1 [Introduction](https://github.com/ucodev/usched/wiki#introduction)
 * 2 [Table of Contents](https://github.com/ucodev/usched/wiki#table-of-contents)
-* 3 [Contributions](https://github.com/ucodev/usched/wiki#contributions)
-* 4 [Releases](https://github.com/ucodev/usched/wiki#releases)
- - 4.1 [Current Stable Release](https://github.com/ucodev/usched/wiki#current-stable-release)
- - 4.2 [Next Stable Release](https://github.com/ucodev/usched/wiki#next-stable-release)
- - 4.3 [Current Unstable Stage](https://github.com/ucodev/usched/wiki#current-unstable-stage)
- - 4.4 [Current Development Tree](https://github.com/ucodev/usched/wiki#current-development-tree)
-* 5 [Portability](https://github.com/ucodev/usched/wiki#portability)
- - 5.1 [Supported Architectures (tested)](https://github.com/ucodev/usched/wiki#supported-architectures-tested)
- - 5.2 [Supported Operating Systems (tested)](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested)
-* 6 [Getting Started](https://github.com/ucodev/usched/wiki#getting-started)
-* 7 [Bugs](https://github.com/ucodev/usched/wiki#bugs)
-* 8 [Reaching the Author](https://github.com/ucodev/usched/wiki#reaching-the-author)
+* 3 [Licensing](https://github.com/ucodev/usched/wiki#licensing)
+* 4 [Contributions](https://github.com/ucodev/usched/wiki#contributions)
+* 5 [Releases](https://github.com/ucodev/usched/wiki#releases)
+ - 5.1 [Current Stable Release](https://github.com/ucodev/usched/wiki#current-stable-release)
+ - 5.2 [Next Stable Release](https://github.com/ucodev/usched/wiki#next-stable-release)
+ - 5.3 [Current Unstable Stage](https://github.com/ucodev/usched/wiki#current-unstable-stage)
+ - 5.4 [Current Development Tree](https://github.com/ucodev/usched/wiki#current-development-tree)
+* 6 [Portability](https://github.com/ucodev/usched/wiki#portability)
+ - 6.1 [Supported Architectures (tested)](https://github.com/ucodev/usched/wiki#supported-architectures-tested)
+ - 6.2 [Supported Operating Systems (tested)](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested)
+* 7 [Getting Started](https://github.com/ucodev/usched/wiki#getting-started)
+* 8 [Bugs](https://github.com/ucodev/usched/wiki#bugs)
+* 9 [Reaching the Author](https://github.com/ucodev/usched/wiki#reaching-the-author)
+
+# Licensing
+uSched is licensed under the [GNU General Public License version 3](https://www.gnu.org/licenses/quick-guide-gplv3.html).
 
 # Contributions
 To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
