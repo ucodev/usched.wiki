@@ -3,7 +3,7 @@
 # Contributions
 To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
 
-Before submitting a pull request, have a look into the [Debugging and Unit Testing](https://github.com/ucodev/usched/wiki/Debugging-and-Unit-Testing) wiki page. It contains some basic tests that should be performed and passed.
+Before submitting a pull request, have a look into the [Debugging and Unit Testing](https://github.com/ucodev/usched/wiki/Debugging-and-Unit-Testing) wiki page. It contains some basic tests that should be performed and passed before submitting any work to the current tree.
 
 If you want to request a new feature, [follow the request form instructions](https://github.com/ucodev/usched/wiki/Requests).
 
