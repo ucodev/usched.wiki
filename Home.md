@@ -4,18 +4,20 @@
 
 # Table of Contents
 
-* 1 [Contributions](https://github.com/ucodev/usched/wiki#contributions)
-* 2 [Releases](https://github.com/ucodev/usched/wiki#releases)
- - 2.1 [Current Stable Release](https://github.com/ucodev/usched/wiki#current-stable-release)
- - 2.2 [Next Stable Release](https://github.com/ucodev/usched/wiki#next-stable-release)
- - 2.3 [Current Unstable Stage](https://github.com/ucodev/usched/wiki#current-unstable-stage)
- - 2.4 [Current Development Tree](https://github.com/ucodev/usched/wiki#current-development-tree)
-* 3 [Portability](https://github.com/ucodev/usched/wiki#portability)
- - 3.1 [Supported Architectures (tested)](https://github.com/ucodev/usched/wiki#supported-architectures-tested)
- - 3.2 [Supported Operating Systems (tested)](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested)
-* 4 [Getting Started](https://github.com/ucodev/usched/wiki#getting-started)
-* 5 [Bugs](https://github.com/ucodev/usched/wiki#bugs)
-* 6 [Reaching the Author](https://github.com/ucodev/usched/wiki#reaching-the-author)
+* 1 [Introduction](https://github.com/ucodev/usched/wiki#introduction)
+* 2 [Table of Contents](https://github.com/ucodev/usched/wiki#table-of-contents)
+* 3 [Contributions](https://github.com/ucodev/usched/wiki#contributions)
+* 4 [Releases](https://github.com/ucodev/usched/wiki#releases)
+ - 4.1 [Current Stable Release](https://github.com/ucodev/usched/wiki#current-stable-release)
+ - 4.2 [Next Stable Release](https://github.com/ucodev/usched/wiki#next-stable-release)
+ - 4.3 [Current Unstable Stage](https://github.com/ucodev/usched/wiki#current-unstable-stage)
+ - 4.4 [Current Development Tree](https://github.com/ucodev/usched/wiki#current-development-tree)
+* 5 [Portability](https://github.com/ucodev/usched/wiki#portability)
+ - 5.1 [Supported Architectures (tested)](https://github.com/ucodev/usched/wiki#supported-architectures-tested)
+ - 5.2 [Supported Operating Systems (tested)](https://github.com/ucodev/usched/wiki#supported-operating-systems-tested)
+* 6 [Getting Started](https://github.com/ucodev/usched/wiki#getting-started)
+* 7 [Bugs](https://github.com/ucodev/usched/wiki#bugs)
+* 8 [Reaching the Author](https://github.com/ucodev/usched/wiki#reaching-the-author)
 
 # Contributions
 To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
@@ -107,4 +109,3 @@ If you think you've found a bug, you can report it by:
 # Reaching the Author
 * Email: pah@ucodev.org
 * Twitter: [@phortas](https://twitter.com/phortas)
-
