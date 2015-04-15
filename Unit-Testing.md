@@ -1,1 +1,27 @@
-TODO
+## Enabling Debugging
+
+Enable uSched debug messages by setting the **CONFIG_DEBUG** definition to **1** in [include/config.h](https://github.com/ucodev/usched/tree/master/include) file:
+
+ #define CONFIG_DEBUG 1
+
+
+## Runtime Analysis
+
+After [Enabling Debugging](), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using valgrind in the following order:
+
+ ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes uss
+ ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes use
+ ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes usd
+
+
+## Static Analysis
+
+Always use [splint](http://www.splint.org/) to analyze the code. If you're unsure about what flags you should use, cleanup the project (running the **undo** script) and perform:
+
+ ~# make test
+
+This will run several static analysis tools, including splint, scan-build and pscan.
+
+## Behavioral Testing
+
+Grant that all features behave as expected. Although the **make test** procedure will perform some behavioral testing by using uSched Client, it's not granted that everything is covered there at all times. Think about what you've done and what will be directly or indirectly affected and run some tests of your own.
