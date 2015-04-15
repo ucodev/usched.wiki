@@ -7,7 +7,7 @@ Enable uSched debug messages by setting the **CONFIG_DEBUG** definition to **1**
 
 ## Runtime Analysis
 
-After [Enabling Debugging](), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using valgrind in the following order:
+After [Enabling Debugging](https://github.com/ucodev/usched/wiki/Unit-Testing#enabling-debugging), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using valgrind in the following order:
 
     ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes uss
     ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes use
