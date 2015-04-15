@@ -5,6 +5,15 @@ Enable uSched debug messages by setting the **CONFIG_DEBUG** definition to **1**
  #define CONFIG_DEBUG 1
 
 
+## Compiler Flags
+
+Always use, at least, the following compiler flags when using **gcc** or **clang**:
+
+    -fstrict-aliasing -pedantic -Wall -Werror
+
+If you're using another compiler, make sure you setup it correctly to trigger the same warnings that are issued on **gcc** (or **clang**) by the above flags.
+
+
 ## Runtime Analysis
 
 After [Enabling Debugging](https://github.com/ucodev/usched/wiki/Unit-Testing#enabling-debugging), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using valgrind in the following order:
