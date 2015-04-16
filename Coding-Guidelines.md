@@ -7,7 +7,7 @@
 ### Functions
 
     /* A function with a few arguments */
-    int func_few_args(int arg1, char *arg2, const char *arg3) {
+    int func_args_few(int arg1, char *arg2, const char *arg3) {
             ...
 
             /* Check for errors */
@@ -20,7 +20,7 @@
     }
 
     /* A function with lots of arguments */
-    int func_many_args(
+    int func_args_many(
             int arg1,
             int arg2,
             char *arg3,
