@@ -12,9 +12,8 @@
             ...
 
             /* Check for errors */
-            if (error) {
+            if (error)
                     return -1;
-            }
 
             /* All good */
             return 0;
@@ -29,7 +28,7 @@
             long arg5,
             unsigned long long arg6)
     {
-            ...
+            ...;
 
             /* Check for errors */
             if (error) {
@@ -44,34 +43,39 @@
 
     switch (opt) {
             case ONE: {
-                    ...
+                    ...;
             }; break;
             case TWO: {
-                    ...
+                    ...;
             }; break;
             default: {
-                    ...
+                    ...;
             }; break;
      }
 
 ### If / Else
 
+    /* Single */
+    if (cond1)
+            ...;
+
+    /* Multiple */
     if (cond1) {
-            ...
+            ...;
     } else if (cond2) {
-            ...
+            ...;
     } else {
-            ...
+            ...;
     }
 
 ### For / While
 
     while (cond) {
-            ...
+            ...;
     }
 
     for (i = 0; cond; i ++) {
-            ...
+            ...;
     }
 
 ### Increments / Decrements
