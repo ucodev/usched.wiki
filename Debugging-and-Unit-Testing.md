@@ -29,7 +29,7 @@ Always use [splint](http://www.splint.org/) to analyze the code. If you're unsur
 
     ~# make test
 
-This will run several static analysis tools, including splint, scan-build and pscan.
+This will run several static analysis tools, including [splint](http://www.splint.org/), [scan-build](http://clang-analyzer.llvm.org/scan-build.html) and [pscan](http://deployingradius.com/pscan/).
 
 ## Behavioral Testing
 
