@@ -115,7 +115,7 @@
 
 ### External Libraries
 
-* The usage of external libraries (aside from libc and some other POSIX libraries) must be optional. Core features of the project must NOT depend on non-standard libraries.
+* The usage of external libraries (aside from [uCodev](http://www.ucodev.org/) libraries, libc and some other POSIX libraries) must be optional. Core features of the project must NOT depend on non-standard libraries.
 * If a new, non-core, feature is to be implemented and requires to be linked to non-standard libraries (or any other third-party objects), this feature must be optional and disabled by default.
 
 
