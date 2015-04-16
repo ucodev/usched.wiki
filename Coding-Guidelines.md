@@ -7,9 +7,15 @@
 
     /* A function with a few arguments */
     int func_few_args(int arg1, char *arg2, const char *arg3) {
-           ...
-           /* All good */
-           return 0;
+            ...
+
+            /* Check for errors */
+            if (error) {
+                    return -1;
+            }
+
+            /* All good */
+            return 0;
     }
 
     /* A function with lots of arguments */
@@ -22,6 +28,12 @@
             unsigned long long arg6)
     {
             ...
+
+            /* Check for errors */
+            if (error) {
+                    return -1;
+            }
+
             /* All good */
             return 0;
     }
@@ -30,13 +42,13 @@
 
     switch (opt) {
             case ONE: {
-                ...
+                    ...
             }; break;
             case TWO: {
-                ...
+                    ...
             }; break;
             default: {
-                ...
+                    ...
             }; break;
      }
 
@@ -56,14 +68,33 @@
             ...
     }
 
-    for ( ; cond; ) {
+    for (i = 0; cond; i ++) {
             ...
     }
 
-## Increment / Decrement
+## Increments / Decrements
 
     i ++;
     -- i;
+
+## Assignments
+
+    var = value;
+
+## Compare
+
+    a < b
+    b > a
+    a <= b
+    b >= a
+    a == b
+    b != a
+
+## Arithmetic
+
+    a + b
+    b += a * c
+    d = (a + b) * c
 
 # Endianess
 
