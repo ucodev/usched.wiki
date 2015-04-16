@@ -63,7 +63,7 @@
 # Endianess
 
 * Always use **stdint.h** types (**uint16_t**, **uint32_t**, etc) on variables that can possibly be transmitted to other systems.
-* Always use htons(), htonl(), ntohs() and ntohl() on uint16_t and uint32_t type variables that are intended to be transmitted to other systems.
+* Always use **htons**(3), **htonl**(3), **ntohs**(3) and **ntohl**(3) on uint16_t and uint32_t type variables that are intended to be transmitted to other systems.
 
 # Portability
 
