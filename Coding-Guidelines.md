@@ -9,7 +9,7 @@
 
     /* A function with a few arguments */
     int func_args_few(int arg1, char *arg2, const char *arg3) {
-            ...
+            ...;
 
             /* Check for errors */
             if (error)
