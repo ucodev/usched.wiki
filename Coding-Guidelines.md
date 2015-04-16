@@ -113,3 +113,9 @@ Grant that your code conforms to C99 and/or C11.
 
 * Grant that your code conforms to, at least, POSIX.1-2001. If, for some good reason, an optimization non-POSIX compliant is used, that portion of code must be optional (and determined in compile time whether it'll be used or not).
 
+### External Libraries
+
+* The usage of external libraries (aside from libc and some other POSIX libraries) must be optional. Core features of the project must NOT depend on non-standard libraries.
+* If a new, non-core, feature is to be implemented and requires to be linked to non-standard libraries (or any other third-party objects), this feature must be optional and disabled by default.
+
+
