@@ -1,4 +1,4 @@
-# Coding Style
+# Style
 ## Indentation
 
 * Do not indent more than 4 times.
