@@ -16,7 +16,7 @@ If you're using another compiler, make sure you setup it correctly to trigger th
 
 ## Runtime Analysis
 
-After [Enabling Debugging](https://github.com/ucodev/usched/wiki/Unit-Testing#enabling-debugging), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using valgrind in the following order:
+After [Enabling Debugging](https://github.com/ucodev/usched/wiki/Unit-Testing#enabling-debugging), build and [install](https://github.com/ucodev/usched/blob/master/INSTALL.txt) the project. Then start uSched modules using [valgrind](http://valgrind.org/) in the following order:
 
     ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes uss
     ~# valgrind --leak-check=full --show-reachable=yes --track-origins=yes use
