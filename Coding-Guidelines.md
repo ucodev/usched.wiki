@@ -1,9 +1,10 @@
-# Indentation
+# Coding Style
+## Indentation
 
 * Do not indent more than 4 times.
 * Refer to the following subsections to see the indentation style used on the project.
 
-## Functions
+### Functions
 
     /* A function with a few arguments */
     int func_few_args(int arg1, char *arg2, const char *arg3) {
@@ -38,7 +39,7 @@
             return 0;
     }
 
-## Switch / Case
+### Switch / Case
 
     switch (opt) {
             case ONE: {
@@ -52,7 +53,7 @@
             }; break;
      }
 
-## If / Else
+### If / Else
 
     if (cond1) {
             ...
@@ -62,7 +63,7 @@
             ...
     }
 
-## For / While
+### For / While
 
     while (cond) {
             ...
@@ -72,16 +73,16 @@
             ...
     }
 
-## Increments / Decrements
+### Increments / Decrements
 
     i ++;
     -- i;
 
-## Assignments
+### Assignments
 
     var = value;
 
-## Compare
+### Compare
 
     a < b
     b > a
@@ -90,24 +91,25 @@
     a == b
     b != a
 
-## Arithmetic
+### Arithmetic
 
     a + b
     b += a * c
     d = (a + b) * c
 
-# Endianess
+# Portability
+
+## Endianess
 
 * Always use **stdint.h** types (**uint16_t**, **uint32_t**, etc) on variables that can possibly be transmitted to other systems.
 * Always use **htons**(3), **htonl**(3), **ntohs**(3) and **ntohl**(3) on uint16_t and uint32_t type variables that are intended to be transmitted to other systems.
 
-# Portability
-
-## C99 / C11
+## Standards
+### C99 / C11
 
 Grant that your code conforms to C99 and/or C11.
 
-## POSIX
+### POSIX
 
 * Grant that your code conforms to, at least, POSIX.1-2001. If, for some good reason, an optimization non-POSIX compliant is used, that portion of code must be optional (and determined in compile time whether it'll be used or not).
 
