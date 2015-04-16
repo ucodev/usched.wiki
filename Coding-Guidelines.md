@@ -42,7 +42,9 @@
 
 ## If / Else
 
-    if (cond) {
+    if (cond1) {
+            ...
+    } else if (cond2) {
             ...
     } else {
             ...
