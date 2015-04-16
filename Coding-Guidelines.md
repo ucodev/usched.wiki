@@ -107,7 +107,7 @@
 ## Standards
 ### C99 / C11
 
-Grant that your code conforms to C99 and/or C11 (pay special attention to strict aliasing rules).
+* Grant that your code conforms to C99 and/or C11 (pay special attention to strict aliasing rules).
 
 ### POSIX
 
