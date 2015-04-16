@@ -2,6 +2,7 @@
 ## Indentation
 
 * Do not indent more than 4 times.
+* Use '\t' instead of white-spaces.
 * Refer to the following subsections to see the indentation style used on the project.
 
 ### Functions
