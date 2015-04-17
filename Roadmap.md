@@ -1,8 +1,9 @@
 # v0.2
 
-* New operations: **hold**, **change**, **status**
+* New operations: **hold**, **change**
 * uSched Status and Statistics (uss)
 * Communication Protocol revision
+* Improved IPC
 * Improved serialization routines
 * Improved documentation
 
@@ -22,14 +23,21 @@
 
 # v0.5
 
-* uSched Verifier (usv)
+* ACLs on uSched Exec (use): whitelist/blacklist execution paths, binaries, etc.
 
 
 # v0.6
 
-* uSched High Availability (ush)
+* Native High-availability support (synchronized distribution)
 
 
 # v0.7
 
 * Full Microsoft Windows support
+
+
+# v0.8
+
+# v0.9
+
+# v1.0
