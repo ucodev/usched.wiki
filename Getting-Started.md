@@ -1,6 +1,12 @@
 (Incomplete)
 
-# Downloading a usable release
+* 1  [Downloading an usable release](https://github.com/ucodev/usched/wiki/Getting-Started#downloading-a-usable-release)
+* 2  [Deploying uSched](https://github.com/ucodev/usched/wiki/Getting-Started#deploying-usched)
+* 3  [Starting uSched](https://github.com/ucodev/usched/wiki/Getting-Started#starting-usched)
+* 4  [Performing some initial tests](https://github.com/ucodev/usched/wiki/Getting-Started#performing-some-initial-tests)
+* 5  [Playing around with uSched](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-usched)
+
+# Downloading an usable release
 
 Currently, the only usable tree is the v0.1. Download it using [wget](https://www.gnu.org/software/wget/):
 
@@ -10,7 +16,7 @@ Or via [curl](http://curl.haxx.se/):
 
     ~$ curl -LO https://github.com/ucodev/usched/archive/v0.1-beta-06.tar.gz
 
-# Deploying the uSched v0.1
+# Deploying uSched
 
 Use the fast track:
 
