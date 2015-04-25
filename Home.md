@@ -43,7 +43,7 @@ The following subsections describe the project planning for the next stable rele
 * [v0.1](https://github.com/ucodev/usched/tree/v0.1) (stable) on 30th April 2015 (expected)
 
 ## Current Unstable Stage
-* [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1)
+* [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1) (Usable for end-users).
 
 ## Current Development Tree
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02) (May not be functional. Developers only.)
