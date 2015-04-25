@@ -78,7 +78,7 @@ Perform a request on a remote machine running uSched:
 
 # Integrate uSched on your apps
 
-.. TODO ..
+Check the [Library Usage Examples](https://github.com/ucodev/usched#library-usage-examples) section of [README.md](https://github.com/ucodev/usched/blob/master/README.md).
 
 # Getting involved
 
