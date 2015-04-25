@@ -24,7 +24,7 @@ This will install all the required libraries and uSched binaries
 
 # Starting uSched
 
-You may want to check the INSTALL.txt file to install the init scripts for your Operating System, but if you want to start uSched right now, just do the following:
+You may want to check the [INSTALL.txt](https://github.com/ucodev/usched/blob/master/doc/text/INSTALL.txt) file to install the init scripts for your Operating System, but if you want to start uSched right now, just do the following:
 
     ~# usched start
 
