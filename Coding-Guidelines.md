@@ -116,7 +116,7 @@
 
 ### POSIX.1-2001
 
-* Grant that your code conforms to, at least, POSIX.1-2001. If, for some good reason, a non-POSIX compliant optimization is used, that portion of code must be optional (and determined in compile time whether it'll be used or not).
+* Grant that your code conforms to, at least, POSIX.1-2001. If, for some good reason, a non-POSIX compliant optimization is used, that portion of code must be optional (and determined at compile time whether it'll be used or not).
 
 ### External Libraries
 
