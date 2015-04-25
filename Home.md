@@ -25,7 +25,7 @@
 uSched is licensed under the [GNU General Public License version 3](https://www.gnu.org/licenses/quick-guide-gplv3.html).
 
 # Contributions
-To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
+To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made. You may want to check the [Next Development Steps](https://github.com/ucodev/usched/wiki/Next-Development-Steps) page to get a picture of what is needed in the short term.
 
 Before submitting a pull request, have a look into the [Coding Guidelines](https://github.com/ucodev/usched/wiki/Coding-Guidelines) and [Debugging and Unit Testing](https://github.com/ucodev/usched/wiki/Debugging-and-Unit-Testing) wiki page. It contains some basic tests that should be performed and passed before submitting any work to the current tree.
 
