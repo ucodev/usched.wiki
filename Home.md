@@ -31,6 +31,8 @@ Before submitting a pull request, have a look into the [Coding Guidelines](https
 
 If you want to request a new feature, [follow the request form instructions](https://github.com/ucodev/usched/wiki/Requests).
 
+If you have great ideas that will make sense to be implemented on uSched, but you don't know how to express it in a consolidated feature, just drop us an [email](mailto:bugs@usched.org) with some guidelines and examples of what you're thinking, so we can discuss it further.
+
 # Releases
 The following subsections describe the project planning for the next stable releases. For a more detailed description of future releases, see the [Roadmap](https://github.com/ucodev/usched/wiki/Roadmap).
 
