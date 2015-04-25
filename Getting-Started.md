@@ -46,4 +46,29 @@ If everything is OK, you'll see your partition information being appended to /tm
 
 # Playing around with uSched
 
-... TODO ...
+Run the do_backups.sh script at 23:00 and then run it every 24 hours:
+
+    ~$ usc run '/usr/local/bin/do_backups.sh' on hour 23 then every 24 hours
+
+Dump 'df -h' output into /tmp/disk_stats.log after 10 minutes of running this command, and run it again every 30 minutes:
+
+    ~$ usc run '/bin/df -h >> /tmp/disk_stats.log' in 10 minutes then every 30 minutes
+
+Run the command 'sync' now, repeat every 45 seconds and stop when the time is 12:00:
+
+    ~$ usc run '/bin/sync' now then every 45 seconds until to time '12:00:00'
+
+Send a some sort of notification in 30 minutes:
+
+    ~$ usc run '/usr/local/bin/notify.sh something' in 30 minutes
+
+Capture network traffic on interface eth0 between 8:00 and 18:00, every day:
+
+    ~# usc run 'tcpdump -i eth0 -w /tmp/traffic_`date +%Y%m%d`.dump' on hour 8 every 1 day
+    ~# usc run 'killall tcpdump' on hour 18 every 1 day
+
+Perform a request on a remote machine running uSched:
+
+    ~$ usc -H remote.example.com -U username run '/usr/local/bin/do_something.sh' on time 11:00:00
+    Password:
+    ~$
