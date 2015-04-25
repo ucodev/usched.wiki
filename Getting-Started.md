@@ -1,6 +1,6 @@
 (Incomplete)
 
-* 1  [Downloading an usable release](https://github.com/ucodev/usched/wiki/Getting-Started#downloading-a-usable-release)
+* 1  [Downloading an usable release](https://github.com/ucodev/usched/wiki/Getting-Started#downloading-an-usable-release)
 * 2  [Deploying uSched](https://github.com/ucodev/usched/wiki/Getting-Started#deploying-usched)
 * 3  [Starting uSched](https://github.com/ucodev/usched/wiki/Getting-Started#starting-usched)
 * 4  [Performing some initial tests](https://github.com/ucodev/usched/wiki/Getting-Started#performing-some-initial-tests)
