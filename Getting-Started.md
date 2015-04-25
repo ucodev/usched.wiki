@@ -4,8 +4,8 @@
 * 4  [Performing some initial tests](https://github.com/ucodev/usched/wiki/Getting-Started#performing-some-initial-tests)
 * 5  [Playing around with uSched](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-usched)
 * 6  [Playing around with remote features](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-remote-features)
-* 8  [Integrate uSched on your apps](https://github.com/ucodev/usched/wiki/Getting-Started#integrate-usched-on-your-apps)
-* 7  [Getting involved](https://github.com/ucodev/usched/wiki/Getting-Started#getting-involved)
+* 7  [Integrate uSched on your apps](https://github.com/ucodev/usched/wiki/Getting-Started#integrate-usched-on-your-apps)
+* 8  [Getting involved](https://github.com/ucodev/usched/wiki/Getting-Started#getting-involved)
 
 # Downloading an usable release
 
