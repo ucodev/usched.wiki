@@ -38,4 +38,6 @@ If you want to know if your uSched installation is working, try something simple
 
 If everything is OK, you'll see your partition information being appended to /tmp/df.out every 5 seconds.
 
+# Playing around with uSched
+
 ... TODO ...
