@@ -11,7 +11,7 @@ Always use, at least, the following compiler flags when using **gcc** or **clang
 
     -fstrict-aliasing -pedantic -Wall -Werror
 
-If you're using another compiler, make sure you setup it correctly to trigger the same warnings that are issued on **gcc** (or **clang**) by the above flags.
+If you're using another compiler, make sure you setup it correctly to trigger the same warnings that are issued by **gcc** (or **clang**) with the above flags.
 
 
 ## Runtime Analysis
