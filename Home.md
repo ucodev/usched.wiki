@@ -27,11 +27,11 @@ uSched is licensed under the [GNU General Public License version 3](https://www.
 # Contributions
 To contribute to the project, [fork it on GitHub](https://github.com/ucodev/usched/network) and send a pull request with a detailed description of the changes, purpose and improvements made.
 
-Before submitting a pull request, have a look into the [Coding Guidelines](https://github.com/ucodev/usched/wiki/Coding-Guidelines) and [Debugging and Unit Testing](https://github.com/ucodev/usched/wiki/Debugging-and-Unit-Testing) wiki page. It contains some basic tests that should be performed and passed before submitting any work to the current tree. You can also visit the #usched channel on irc.freenode.org.
+Before submitting a pull request, have a look into the [Coding Guidelines](https://github.com/ucodev/usched/wiki/Coding-Guidelines) and [Debugging and Unit Testing](https://github.com/ucodev/usched/wiki/Debugging-and-Unit-Testing) wiki page. It contains some basic tests that should be performed and passed before submitting any work to the current tree.
 
 If you want to request a new feature, [follow the request form instructions](https://github.com/ucodev/usched/wiki/Requests).
 
-If you have great ideas that will make sense to be implemented on uSched, but you don't know how to express it in a consolidated feature, just drop us an [email](mailto:bugs@usched.org) with some guidelines and examples of what you're thinking, so we can discuss it further.
+If you have great ideas that will make sense to be implemented on uSched, but you don't know how to express it in a consolidated feature, just drop us an [email](mailto:bugs@usched.org) with some guidelines and examples of what you're thinking, so we can discuss it further. You can also visit the #usched channel on irc.freenode.org.
 
 # Releases
 The following subsections describe the project planning for the next stable releases. For a more detailed description of future releases, see the [Roadmap](https://github.com/ucodev/usched/wiki/Roadmap).
