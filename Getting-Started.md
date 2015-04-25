@@ -76,6 +76,10 @@ Perform a request on a remote machine running uSched:
     Password:
     ~$
 
+You can also use the **non-recommended** -P flag in order to inline the password on the command-line:
+
+    ~$ usc -H remote.example.com -U username -P userpass run '/usr/local/bin/do_something.sh' on time 11:00:00
+
 # Integrate uSched on your apps
 
 Check the [Library Usage Examples](https://github.com/ucodev/usched#library-usage-examples) section of [README.md](https://github.com/ucodev/usched/blob/master/README.md).
