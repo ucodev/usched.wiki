@@ -1,10 +1,9 @@
-(Incomplete)
-
 * 1  [Downloading an usable release](https://github.com/ucodev/usched/wiki/Getting-Started#downloading-an-usable-release)
 * 2  [Deploying uSched](https://github.com/ucodev/usched/wiki/Getting-Started#deploying-usched)
 * 3  [Starting uSched](https://github.com/ucodev/usched/wiki/Getting-Started#starting-usched)
 * 4  [Performing some initial tests](https://github.com/ucodev/usched/wiki/Getting-Started#performing-some-initial-tests)
 * 5  [Playing around with uSched](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-usched)
+* 6  [Getting involved](https://github.com/ucodev/usched/wiki/Getting-Started#getting-involved)
 
 # Downloading an usable release
 
@@ -72,3 +71,7 @@ Perform a request on a remote machine running uSched:
     ~$ usc -H remote.example.com -U username run '/usr/local/bin/do_something.sh' on time 11:00:00
     Password:
     ~$
+
+# Getting involved
+
+Check the [Contributions](https://github.com/ucodev/usched/wiki#contributions) section of this wiki.
