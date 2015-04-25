@@ -46,7 +46,7 @@ The following subsections describe the project planning for the next stable rele
 * [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1)
 
 ## Current Development Tree
-* [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02)
+* [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02) (May not be functional. Developers only.)
 
 
 # Portability
