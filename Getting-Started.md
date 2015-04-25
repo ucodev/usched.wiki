@@ -3,7 +3,9 @@
 * 3  [Starting uSched](https://github.com/ucodev/usched/wiki/Getting-Started#starting-usched)
 * 4  [Performing some initial tests](https://github.com/ucodev/usched/wiki/Getting-Started#performing-some-initial-tests)
 * 5  [Playing around with uSched](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-usched)
-* 6  [Getting involved](https://github.com/ucodev/usched/wiki/Getting-Started#getting-involved)
+* 6  [Playing around with remote features](https://github.com/ucodev/usched/wiki/Getting-Started#playing-around-with-remote-features)
+* 8  [Integrating uSched on your apps](https://github.com/ucodev/usched/wiki/Getting-Started#integrating-usched-on-your-apps)
+* 7  [Getting involved](https://github.com/ucodev/usched/wiki/Getting-Started#getting-involved)
 
 # Downloading an usable release
 
@@ -66,11 +68,17 @@ Capture network traffic on interface eth0 between 8:00 and 18:00, every day:
     ~# usc run 'tcpdump -i eth0 -w /tmp/traffic_`date +%Y%m%d`.dump' on hour 8 every 1 day
     ~# usc run 'killall tcpdump' on hour 18 every 1 day
 
+# Playing around with remote features
+
 Perform a request on a remote machine running uSched:
 
     ~$ usc -H remote.example.com -U username run '/usr/local/bin/do_something.sh' on time 11:00:00
     Password:
     ~$
+
+# Integrate uSched on your apps
+
+.. TODO ..
 
 # Getting involved
 
