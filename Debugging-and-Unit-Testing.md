@@ -34,3 +34,7 @@ This will run several static analysis tools, including [splint](http://www.splin
 ## Behavioral Testing
 
 Grant that all features behave as expected. Although the **make test** procedure will perform some behavioral testing by using uSched Client, it's not granted that everything is covered there at all times. Think about what you've done and what will be directly or indirectly affected and run some tests of your own.
+
+## Remote Testing
+
+When working with code that may affect remote management features, always grant that remote connections are working as expected. If possible, run the client and the server in two different architectures with different endianness (you can use [qemu](http://wiki.qemu.org/Main_Page) for that purpose). If you can't perform such tests, request someone to do it for you.
