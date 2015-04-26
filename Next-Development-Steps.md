@@ -14,7 +14,7 @@ This section describes what's currently needed (short to mid-term) for the uSche
 
 # Internals
 
-* <s>Migrate POSIX Message Queues to System V Messages</s> (already in progress since v0.2-dev-46).
+* <s>Migrate POSIX Message Queues to System V Messages</s> [IN_PROGRESS].
 
 # Auditing and Security
 
