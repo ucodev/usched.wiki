@@ -94,7 +94,7 @@ The current uSched tree will probably work on other architectures that are not l
 
     ~$ usc run 'wget https://github.com/ucodev/usched/wiki/Getting-Started' now
 
-or click [here](https://github.com/ucodev/usched/wiki/Getting-Started).
+(Kidding :)... just jump to the [Getting Started](https://github.com/ucodev/usched/wiki/Getting-Started) page)
 
 # Getting Help
 
