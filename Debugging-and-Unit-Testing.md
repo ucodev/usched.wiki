@@ -37,4 +37,4 @@ Grant that all features behave as expected. Although the **make test** procedure
 
 ## Remote Testing
 
-When working with code that may affect remote management features, always grant that remote connections are working as expected. If possible, run the client and the server in two different architectures with different endianness (you can use [qemu](http://wiki.qemu.org/Main_Page) for that purpose). If you can't perform such tests, request someone to do it for you.
+When working with code that may affect remote management features, always grant that remote connections are working as expected. If possible, run the client and the server in two different architectures with different endianness (you can use [qemu](http://wiki.qemu.org/Main_Page) for that purpose). If you can't, or don't want to perform such tests, request some uSched developer to do it for you.
