@@ -45,7 +45,7 @@ The following subsections describe the project planning for the next stable rele
 ## Current Unstable Stage
 * [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1) (Usable for end-users).
 
-## Current Development Tree
+## Current Development Tree (master)
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02) (May not be functional. Developers only.)
 
 
