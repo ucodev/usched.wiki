@@ -37,13 +37,13 @@ If you have great ideas that will make sense to be implemented on uSched, but yo
 The following subsections describe the project planning for the next stable releases. For a more detailed description of future releases, see the [Roadmap](https://github.com/ucodev/usched/wiki/Roadmap).
 
 ## Current Stable Release
-* (no stable releases are available yet)
+* [v0.1](https://github.com/ucodev/usched/releases/tag/v0.1)
 
 ## Next Stable Release
-* [v0.1](https://github.com/ucodev/usched/tree/v0.1) (stable) on 30th May 2015 (expected)
+* [v0.2](https://github.com/ucodev/usched/master) on 30th June 2015 (expected)
 
 ## Current Unstable Stage
-* [v0.1-beta-xx](https://github.com/ucodev/usched/tree/v0.1) (Usable for end-users).
+* [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) (Usable for end-users).
 
 ## Current Development Tree (master)
 * [v0.2-dev-xx](https://github.com/ucodev/usched/wiki/Roadmap#v02) (May not be functional. Developers only.)
@@ -63,7 +63,7 @@ This section addresses information regarding the currently supported operating s
  - PPC
  - ESA/390
 
-* [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) is supported (fully tested) on the following architectures:
+* [v0.1](https://github.com/ucodev/usched/releases/tag/v0.1) is supported (fully tested) on the following architectures:
  - x86/x64
  - ARM
  - SPARC
@@ -83,7 +83,7 @@ The current uSched tree will probably work on other architectures that are not l
  - [Minix](http://www.minix3.org) (>= 3)
  - [Microsoft Windows](http://windows.microsoft.com) (>= 7) [client only]
 
-* [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) is supported (fully tested)  on the following operating systems:
+* [v0.1](https://github.com/ucodev/usched/releases/tag/v0.1) is supported (fully tested)  on the following operating systems:
  - [Linux](http://www.kernel.org) (kernel >= 3.x.x)
  - [FreeBSD](http://www.freebsd.org) 10.1
  - [OpenBSD](http://www.openbsd.org) (>= 5.6)
