@@ -40,7 +40,7 @@ The following subsections describe the project planning for the next stable rele
 * [v0.1](https://github.com/ucodev/usched/releases/tag/v0.1)
 
 ## Next Stable Release
-* [v0.2](https://github.com/ucodev/usched/master) on 30th June 2015 (expected)
+* [v0.2](https://github.com/ucodev/usched/master) [in progress]
 
 ## Current Unstable Stage
 * [v0.1-beta-06](https://github.com/ucodev/usched/releases/tag/v0.1-beta-06) (Usable for end-users).
