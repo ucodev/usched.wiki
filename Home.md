@@ -112,8 +112,8 @@ Ask your question on one of the following websites, depending on the question:
 If you think you've found a bug, you can report it by:
 
 * Opening an [Issue on GitHub](https://github.com/ucodev/usched/issues)
-* Sending an email to bugs@ucodev.org
+* Sending an email to bugs at ucodev dot org
 
 
 # Reaching the Author
-* Email: pah@ucodev.org
+* Email: pah at ucodev dot org
