@@ -98,7 +98,7 @@ The current uSched tree will probably work on other architectures that are not l
 
 # Getting Help
 
-If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, ask your question on one of the following websites, depending on the question:
+Ask your question on one of the following websites, depending on the question:
 
 * For questions regarding command-line usage or programming interface:
  - Ask your question on [Stack Overflow](http://stackoverflow.com/), preferably with the tag **usched** if available.
@@ -112,9 +112,8 @@ If you're an IRC user, go to the **#usched** @ **irc.freenode.net**. Otherwise, 
 If you think you've found a bug, you can report it by:
 
 * Opening an [Issue on GitHub](https://github.com/ucodev/usched/issues)
-* Sending an email to bugs@usched.org
+* Sending an email to bugs@ucodev.org
 
 
 # Reaching the Author
 * Email: pah@ucodev.org
-* Twitter: [@phortas](https://twitter.com/phortas)
